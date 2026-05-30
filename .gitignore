@@ -1,0 +1,26 @@
+﻿# Данные
+data.csv
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Файлы логов
+*.log
+
+# Временные файлы
+*.tmp
+*.temp
